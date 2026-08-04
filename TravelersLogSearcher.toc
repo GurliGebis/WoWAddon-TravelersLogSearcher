@@ -1,0 +1,32 @@
+## Interface: 120007
+## Title: Traveler's Log Searcher
+## Description: Adds a search box to the Traveler's Log (Monthly Activities)
+## Version: @project-version@
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## Notes: Adds a search box to the Traveler's Log (Monthly Activities)
+## Author: GurliGebis
+## X-Category: Miscellaneous
+## X-Curse-Packaged-Version: @project-version@
+## X-Curse-Project-Name: Traveler's Log Searcher
+## X-Curse-Project-ID: 1638971
+## Category-enUS: User Interface
+## Category-deDE: Benutzerinterface
+## Category-esES: Interfaz de usuario
+## Category-esMX: Interfaz de usuario
+## Category-frFR: Interface utilisateur
+## Category-itIT: Interfaccia utente
+## Category-koKR: 사용자 인터페이스
+## Category-ptBR: Interface do usuário
+## Category-ruRU: Интерфейс пользователя
+## Category-zhCN: 用户界面
+## Category-zhTW: 使用者介面
+## SavedVariables: TravelersLogSearcherDB
+
+# Libs
+embeds.xml
+
+# Core
+Main.lua
+
+# Modules
+Modules\modules.xml

@@ -1,0 +1,4 @@
+<Ui>
+    <Include file="Locale\LocaleModule.xml" />
+    <Include file="Search\SearchModule.xml" />
+</Ui>
