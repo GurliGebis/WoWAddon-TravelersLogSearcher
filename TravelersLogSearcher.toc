@@ -1,4 +1,4 @@
-## Interface: 120007
+## Interface: 120100
 ## Title: Traveler's Log Searcher
 ## Description: Adds a search box to the Traveler's Log (Monthly Activities)
 ## Version: @project-version@
