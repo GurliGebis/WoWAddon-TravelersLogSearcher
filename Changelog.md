@@ -1,5 +1,6 @@
 # 12.1.0-20260904-1
 * Adjust strata to move above graphics.
+* Change background to not be transparent.
 
 # 12.1.0-20260812-1
 * Updated TOC to match 12.1.0

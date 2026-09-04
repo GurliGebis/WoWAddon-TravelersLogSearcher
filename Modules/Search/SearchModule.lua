@@ -160,6 +160,19 @@ function SearchModule:InstallSearch()
     searchBox:SetSize(220, 24)
     searchBox:SetPoint("TOP", EncounterJournal, "TOP", 20, -30)
 
+    -- SearchBoxTemplate's own border/fill art is semi-transparent, which becomes
+    -- distracting now that the box renders above the header artwork. Anchor a
+    -- solid fill to the template's own Left/Right border pieces (not hardcoded
+    -- frame offsets) so it tracks the visible border. It's inset slightly on
+    -- every side since the border art has rounded corners and a little padding
+    -- above its top edge, both of which are smaller than the pieces' full bounds.
+    local SEARCH_BOX_BG_INSET_X, SEARCH_BOX_BG_INSET_Y = 3, 2
+
+    local searchBoxBackground = searchBox:CreateTexture(nil, "BACKGROUND", nil, -8)
+    searchBoxBackground:SetColorTexture(0, 0, 0, 0.85)
+    searchBoxBackground:SetPoint("TOPLEFT", searchBox.Left, "TOPLEFT", SEARCH_BOX_BG_INSET_X, -SEARCH_BOX_BG_INSET_Y)
+    searchBoxBackground:SetPoint("BOTTOMRIGHT", searchBox.Right, "BOTTOMRIGHT", -SEARCH_BOX_BG_INSET_X, SEARCH_BOX_BG_INSET_Y)
+
     local origOnTextChanged = searchBox:GetScript("OnTextChanged")
     searchBox:SetScript("OnTextChanged", function(self, ...)
         if origOnTextChanged then
