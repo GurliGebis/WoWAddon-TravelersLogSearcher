@@ -1,3 +1,6 @@
+# 12.1.0-20260904-1
+* Adjust strata to move above graphics.
+
 # 12.1.0-20260812-1
 * Updated TOC to match 12.1.0
 

@@ -155,6 +155,8 @@ function SearchModule:InstallSearch()
     end
 
     searchBox = CreateFrame("EditBox", addonName .. "SearchBox", monthlyActivitiesFrame, "SearchBoxTemplate")
+    searchBox:SetFrameStrata("HIGH")
+    searchBox:SetFrameLevel(searchBox:GetFrameLevel() + 50)
     searchBox:SetSize(220, 24)
     searchBox:SetPoint("TOP", EncounterJournal, "TOP", 20, -30)
 
