@@ -1,3 +1,6 @@
+# 12.1.5-20261014-1
+* Updated Retail TOC to match 12.1.5
+
 # 12.1.0-20260904-1
 * Adjust strata to move above graphics.
 * Change background to not be transparent.
